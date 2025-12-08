@@ -1,0 +1,33 @@
+Este diretório base contem os arquivos do Trabalho Prático da disciplina de Programação Matemática - UFLA - 2025/2
+
+Autor: Júnior Assis Barreto Bernardes
+
+
+1) Modo de execução dos scripts: cada um dos scripts apresentados abaixo permite a execução para uma determinada instância passada por parâmetro e permite a execução em uma lista de instâncias, utilizando o arquivo 'lista_instancias.txt' disponível na raiz do diretório base. Portanto, a execução pode ser uma das seguintes formas:
+
+Execução para uma instância específica
+$python3 <script> <nome_instancia>
+Exemplo: solver.py 1_hes (note que o nome da instância deve ser o mesmo nome do arquivo da instância disponível no diretório '/alwabp')
+Nesse modo de execução, o resultado da execução é mostrado na tela e é salvo nos arquivos <nome_instancia> e <nome_instancia>.log, dentro do diretório '/resultados'
+
+Execução para uma lista de instâncias 
+$python3 <script>
+Exemplo: tabu_search_not_random.py 
+Note que nesse caso não há parâmetros, basta preencher o arquivo 'lista_instancias.txt' (disponível na raiz do diretório base) com os nomes completos das instâncias. Exemplo: "heskia	1".
+O arquivo 'lista_instancias.txt' já se encontra preenchido com as instâncias que foram definidas como parte do trabalho prático.
+Nesse modo de execução, o resultado da execução somente é salvo nos arquivos <nome_instancia>_<identificador_script> e <nome_instancia>.log (o log do Gurobi somente é gravado pelo script solver.py), dentro do diretório '/resultados'
+
+
+Foram desenvolvidos três scripts, que podem ser executados conforme mostrado acima:
+1.1) solver.py
+1.2) tabu_search_not_random.py
+1.3) tabu_search_random.py
+
+
+2) Subdiretório '/alwabp': contém as instâncias a serem utilizadas como entrada para os scripts.
+
+3) Subdiretório '/docs': contém o relatório final do Trabalho Prático, em formato PDF
+
+4) Subdiretório '/resultados': contém os arquivos gerados ao final das execuções dos scripts, contendo os resultados para a(s) instância(s) utilizada(s) na execução. Sempre que uma execução de script é realizada, é sobrescrito o arquivo de resultado da instância relacionado com o script em questão. Cada arquivo de resultado contém o nome da instância e o identificador do script que gerou o arquivo.
+
+5) Arquivo 'lista_instancias.txt': arquivo texto que contém um nome de instância por linha, em que o nome da instância é o nome do grupo da instância e o identificador numérico da instância separados por 1 (um) espaço em branco.
